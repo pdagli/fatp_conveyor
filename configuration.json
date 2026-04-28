@@ -1,0 +1,300 @@
+{
+  "name": "Library",
+  "applications": [
+    {
+      "version": 32,
+      "name": "#global",
+      "initialSequence": "#startup",
+      "sequences": [
+        {
+          "name": "#startup",
+          "type": "Sequence",
+          "parameters": {
+            "parentController": "22c4c87e-1b56-4ab2-a034-b623f0484353"
+          },
+          "instructions": [
+            {
+              "schemaId": "47253928-aa4f-404d-939c-379057ad7586",
+              "name": "controller",
+              "parameters": {
+                "friendlyName": "MachineMotion AI",
+                "uuid": "22c4c87e-1b56-4ab2-a034-b623f0484353",
+                "productId": "1.5kW",
+                "softwareVersion": "3.4.0"
+              }
+            },
+            {
+              "schemaId": "b4918409-eba2-4932-9ae1-cfb2e75c92be",
+              "name": "axis",
+              "parameters": {
+                "friendlyName": "Section A",
+                "uuid": "47b406d0-52db-4fc8-a9ce-eb27d7a5f23f",
+                "controllerId": "22c4c87e-1b56-4ab2-a034-b623f0484353",
+                "parentMotor": {
+                  "type": "stepServo",
+                  "uuid": "d29aa54c-0579-4720-8a03-5a78b1af6cbb",
+                  "address": {
+                    "type": "motor",
+                    "port": 1,
+                    "index": 1
+                  },
+                  "gearRatio": 1,
+                  "mechanicalActuatorType": {
+                    "actuatorType": "custom",
+                    "mmPerRotation": 150
+                  },
+                  "tuningProfile": {
+                    "name": "default"
+                  },
+                  "homingProfile": {
+                    "velocity": 69,
+                    "acceleration": 138,
+                    "homeSensorOffset": 0
+                  },
+                  "direction": 1
+                },
+                "childMotors": []
+              }
+            },
+            {
+              "schemaId": "b4918409-eba2-4932-9ae1-cfb2e75c92be",
+              "name": "axis",
+              "parameters": {
+                "friendlyName": "Section B",
+                "uuid": "75d21b6e-3414-423b-aaf6-0076b63c4d30",
+                "controllerId": "22c4c87e-1b56-4ab2-a034-b623f0484353",
+                "parentMotor": {
+                  "type": "stepServo",
+                  "uuid": "c1c93f8b-12d4-48d0-8414-b1abacf35d8c",
+                  "address": {
+                    "type": "motor",
+                    "port": 1,
+                    "index": 2
+                  },
+                  "gearRatio": 1,
+                  "mechanicalActuatorType": {
+                    "actuatorType": "custom",
+                    "mmPerRotation": 150
+                  },
+                  "tuningProfile": {
+                    "name": "default"
+                  },
+                  "homingProfile": {
+                    "velocity": 69,
+                    "acceleration": 138,
+                    "homeSensorOffset": 0
+                  },
+                  "direction": 1
+                },
+                "childMotors": []
+              }
+            },
+            {
+              "schemaId": "b4918409-eba2-4932-9ae1-cfb2e75c92be",
+              "name": "axis",
+              "parameters": {
+                "friendlyName": "Section C",
+                "uuid": "b3217425-59bb-47b8-8e36-7db14ef9ebd1",
+                "controllerId": "22c4c87e-1b56-4ab2-a034-b623f0484353",
+                "parentMotor": {
+                  "type": "stepServo",
+                  "uuid": "29acd090-2e79-41a0-a580-743c04966f1d",
+                  "address": {
+                    "type": "motor",
+                    "port": 1,
+                    "index": 3
+                  },
+                  "gearRatio": 1,
+                  "mechanicalActuatorType": {
+                    "actuatorType": "custom",
+                    "mmPerRotation": 150
+                  },
+                  "tuningProfile": {
+                    "name": "default"
+                  },
+                  "homingProfile": {
+                    "velocity": 69,
+                    "acceleration": 138,
+                    "homeSensorOffset": 0
+                  },
+                  "direction": 1
+                },
+                "childMotors": []
+              }
+            },
+            {
+              "schemaId": "b4918409-eba2-4932-9ae1-cfb2e75c92be",
+              "name": "axis",
+              "parameters": {
+                "friendlyName": "Section D",
+                "uuid": "3386e1ca-1b3b-418c-a143-c9c858e61c49",
+                "controllerId": "22c4c87e-1b56-4ab2-a034-b623f0484353",
+                "parentMotor": {
+                  "type": "stepServo",
+                  "uuid": "621a500d-1629-4538-98b0-11e40e21ef9b",
+                  "address": {
+                    "type": "motor",
+                    "port": 1,
+                    "index": 4
+                  },
+                  "gearRatio": 1,
+                  "mechanicalActuatorType": {
+                    "actuatorType": "custom",
+                    "mmPerRotation": 150
+                  },
+                  "tuningProfile": {
+                    "name": "default"
+                  },
+                  "homingProfile": {
+                    "velocity": 69,
+                    "acceleration": 138,
+                    "homeSensorOffset": 0
+                  },
+                  "direction": 1
+                },
+                "childMotors": []
+              }
+            },
+            {
+              "schemaId": "b4918409-eba2-4932-9ae1-cfb2e75c92be",
+              "name": "axis",
+              "parameters": {
+                "friendlyName": "Section E",
+                "uuid": "b5dd4509-95ca-4d64-90a4-18acc27f89b8",
+                "controllerId": "22c4c87e-1b56-4ab2-a034-b623f0484353",
+                "parentMotor": {
+                  "type": "stepServo",
+                  "uuid": "b2acf572-01df-474a-9aea-f33ab210cac2",
+                  "address": {
+                    "type": "motor",
+                    "port": 2,
+                    "index": 4
+                  },
+                  "gearRatio": 1,
+                  "mechanicalActuatorType": {
+                    "actuatorType": "custom",
+                    "mmPerRotation": 150
+                  },
+                  "tuningProfile": {
+                    "name": "default"
+                  },
+                  "homingProfile": {
+                    "velocity": 69,
+                    "acceleration": 138,
+                    "homeSensorOffset": 0
+                  },
+                  "direction": 1
+                },
+                "childMotors": []
+              }
+            },
+            {
+              "schemaId": "b4918409-eba2-4932-9ae1-cfb2e75c92be",
+              "name": "axis",
+              "parameters": {
+                "friendlyName": "Section F",
+                "uuid": "32f044ef-2fa2-428d-9283-4bd8c4acc3fc",
+                "controllerId": "22c4c87e-1b56-4ab2-a034-b623f0484353",
+                "parentMotor": {
+                  "type": "stepServo",
+                  "uuid": "0ebe410e-2514-4945-99ce-dd6896f980dc",
+                  "address": {
+                    "type": "motor",
+                    "port": 2,
+                    "index": 3
+                  },
+                  "gearRatio": 1,
+                  "mechanicalActuatorType": {
+                    "actuatorType": "custom",
+                    "mmPerRotation": 150
+                  },
+                  "tuningProfile": {
+                    "name": "default"
+                  },
+                  "homingProfile": {
+                    "velocity": 69,
+                    "acceleration": 138,
+                    "homeSensorOffset": 0
+                  },
+                  "direction": 1
+                },
+                "childMotors": []
+              }
+            },
+            {
+              "schemaId": "b4918409-eba2-4932-9ae1-cfb2e75c92be",
+              "name": "axis",
+              "parameters": {
+                "friendlyName": "Section G",
+                "uuid": "fbe7ae6c-9c75-4fc6-9934-8236b4090201",
+                "controllerId": "22c4c87e-1b56-4ab2-a034-b623f0484353",
+                "parentMotor": {
+                  "type": "stepServo",
+                  "uuid": "66d8673b-6869-41b8-9ae0-a6afe7f37829",
+                  "address": {
+                    "type": "motor",
+                    "port": 2,
+                    "index": 2
+                  },
+                  "gearRatio": 1,
+                  "mechanicalActuatorType": {
+                    "actuatorType": "custom",
+                    "mmPerRotation": 150
+                  },
+                  "tuningProfile": {
+                    "name": "default"
+                  },
+                  "homingProfile": {
+                    "velocity": 69,
+                    "acceleration": 138,
+                    "homeSensorOffset": 0
+                  },
+                  "direction": 1
+                },
+                "childMotors": []
+              }
+            },
+            {
+              "schemaId": "b4918409-eba2-4932-9ae1-cfb2e75c92be",
+              "name": "axis",
+              "parameters": {
+                "friendlyName": "Section H",
+                "uuid": "b1c913b1-41b3-470b-b4e6-ad8f3a860a92",
+                "controllerId": "22c4c87e-1b56-4ab2-a034-b623f0484353",
+                "parentMotor": {
+                  "type": "stepServo",
+                  "uuid": "dbfd12f6-a433-4cfe-9480-f204fd221ac5",
+                  "address": {
+                    "type": "motor",
+                    "port": 2,
+                    "index": 1
+                  },
+                  "gearRatio": 1,
+                  "mechanicalActuatorType": {
+                    "actuatorType": "custom",
+                    "mmPerRotation": 150
+                  },
+                  "tuningProfile": {
+                    "name": "default"
+                  },
+                  "homingProfile": {
+                    "velocity": 69,
+                    "acceleration": 138,
+                    "homeSensorOffset": 0
+                  },
+                  "direction": 1
+                },
+                "childMotors": []
+              }
+            }
+          ]
+        }
+      ],
+      "assets": []
+    }
+  ],
+  "configAppName": "#global",
+  "version": 52,
+  "autoLaunchApplicationId": null,
+  "assets": []
+}
